@@ -1,4 +1,6 @@
-# Student Information:
-   Name: Emily Ayala
-   Git_hub Handle: ayalaemmylou
-   Link to course Repo: [https://github.com/bcb420-2020][course repo]
+# Student Information:<br />
+*    Name: Emily Ayala<br />
+*    Git_hub Handle: ayalaemmylou<br />
+*    Link to course Repo: [course repo here](https://github.com/bcb420-2020)<br />
+# Journal Entries:<br />
+* Journal Entry: [Downloading and Installing Docker](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Home/_edit)
