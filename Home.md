@@ -3,4 +3,4 @@
 *    Git_hub Handle: ayalaemmylou<br />
 *    Link to course Repo: [course repo here](https://github.com/bcb420-2020)<br />
 # Journal Entries:<br />
-* Journal Entry: [Downloading and Installing Docker](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Home/_edit)
+* Journal Entry: [Downloading and Installing Docker](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Downloading-and-Installing-Docker)
