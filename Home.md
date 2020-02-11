@@ -5,3 +5,4 @@
 # Journal Entries:<br />
 * Journal Entry: [Downloading and Installing Docker](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Downloading-and-Installing-Docker)
 * Journal Entry: [Assignment 1](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Assignment-1)
+* Journal Entry: [Refocusing on this course](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Refocusing-on-this-course-and-plan-for-future-success)
