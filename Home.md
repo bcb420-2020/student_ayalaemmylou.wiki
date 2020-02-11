@@ -9,4 +9,4 @@
 * Journal Entry: [Homework Assignment](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Homework-Assignment)
 * Preparatory Materials:
 * Assignment 2: 
-* * Journal Entry: [Getting Started]()
+  * Journal Entry: [Getting Started]()
