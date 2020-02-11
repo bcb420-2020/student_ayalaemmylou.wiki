@@ -7,3 +7,6 @@
 * Journal Entry: [Assignment 1](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Assignment-1)
 * Journal Entry: [Refocusing on this course](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Refocusing-on-this-course-and-plan-for-future-success)
 * Journal Entry: [Homework Assignment](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Homework-Assignment)
+* Preparatory Materials:
+* Assignment 2: 
+** Journal Entry: [Getting Started]()
