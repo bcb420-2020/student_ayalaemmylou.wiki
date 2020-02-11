@@ -1,5 +1,6 @@
 February 11th 2020
 Homework Assignment - Due February 11, 2020
+
 Find an annotation data set: The Human Protein Atlas
 
 What sort of data is it? What sort of information does it offer us?
