@@ -10,3 +10,4 @@
 * Preparatory Materials:
 * Assignment 2: 
   * Journal Entry: [Getting Started](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Getting-Started)
+  * Journal Entry: [Doing the Assignment] (https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Doing-Assignment-2:-March-1st-2020)
