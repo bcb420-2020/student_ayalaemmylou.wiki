@@ -1,4 +1,10 @@
 March 1st 2020:
 
-After reading over the assignment I first went to load my assignment 1 in Rstudio and review what was done there and what was needed for this assignment. 
+After reading over the assignment I first went to load my assignment 1 in Rstudio and review what was done there and what was needed for this assignment. I am supposed to look at the MSG plot from assignment 1, but any effort to plot something resulted in my computer crashing.  I've tried to log into the cs labs but am unable to do so, I don't know of another way I can run this.
+
+Next step is going to the lecture slides.
+
+I have a R script file where I'm putting the code before moving it to an R Markdown.  
+
+Next I read the paper over again that pertains to the data I'm using.
 
