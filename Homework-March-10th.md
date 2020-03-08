@@ -5,3 +5,12 @@ I downloaded the mesenchymal vs immuno rank file from [here](https://github.com/
 Looking up how to do a GSEA analysis I am brought to [this guide](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html)
 
 I had to enter my email to register in order to be able to download it.
+
+Downloaded GSEA v4.0.3 for Windows from [here](https://www.gsea-msigdb.org/gsea/downloads.jsp) and installed.  Upon investigating further it appears that this is a program to generate a pre-ranked gene list.  Which is what I'm starting with.  
+
+Starting back at the top I followed [this user guide](https://www.genepattern.org/user-guide) and the GenePattern public server. Searching for the GSEAPreranked module.   It was run with number of permutations set at 1000
+
+
+
+
+
