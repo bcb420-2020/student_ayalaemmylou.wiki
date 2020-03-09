@@ -8,7 +8,10 @@ I had to enter my email to register in order to be able to download it.
 
 Downloaded GSEA v4.0.3 for Windows from [here](https://www.gsea-msigdb.org/gsea/downloads.jsp) and installed.  Upon investigating further it appears that this is a program to generate a pre-ranked gene list.  Which is what I'm starting with.  
 
-Starting back at the top I followed [this user guide](https://www.genepattern.org/user-guide) and the GenePattern public server. Searching for the GSEAPreranked module.   It was run with number of permutations set at 1000
+Starting back at the top I followed [this user guide](https://www.genepattern.org/user-guide) and the GenePattern public server. Searching for the GSEAPreranked module.   It was run with number of permutations set at 1000.
+
+After leaving it to run I came back to this error "A 'chip.platform.file' must be provided for collapse/remap".  I reran it selecting "No collapse"
+
 
 
 
