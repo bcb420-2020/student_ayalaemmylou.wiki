@@ -12,6 +12,8 @@ Starting back at the top I followed [this user guide](https://www.genepattern.or
 
 After leaving it to run I came back to this error "A 'chip.platform.file' must be provided for collapse/remap".  I reran it selecting "No collapse"
 
+The results are in [[https://github.com/bcb420-2020/student_ayalaemmylou/blob/master/212021/ANGIOGENESIS%25GOBP%25GO_0001525.html|alt=here]]
+
 
 
 
