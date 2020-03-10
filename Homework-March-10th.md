@@ -16,6 +16,12 @@ March 9th
 
 The results are [here](https://github.com/bcb420-2020/student_ayalaemmylou/blob/master/212021/ANGIOGENESIS%25GOBP%25GO_0001525.html) and looked at the [user guide](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideTEXT.htm#_Interpreting_GSEA_Results) to try to interpret the results.
 
+The questions:
+
+1. Explain the reasons for using each of the above parameters.
+maximum geneset size of 200
+minimum geneset size of 15
+gene set permutation
 
 
 
