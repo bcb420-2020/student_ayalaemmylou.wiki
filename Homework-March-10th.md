@@ -12,7 +12,8 @@ Starting back at the top I followed [this user guide](https://www.genepattern.or
 
 After leaving it to run I came back to this error "A 'chip.platform.file' must be provided for collapse/remap".  I reran it selecting "No collapse"
 
-The results are [here](https://github.com/bcb420-2020/student_ayalaemmylou/blob/master/212021/ANGIOGENESIS%25GOBP%25GO_0001525.html)
+The results are [here](https://github.com/bcb420-2020/student_ayalaemmylou/blob/master/212021/ANGIOGENESIS%25GOBP%25GO_0001525.html) and looked at the [user guide](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideTEXT.htm#_Interpreting_GSEA_Results) to try to interpret the results.
+
 
 
 
