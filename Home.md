@@ -8,6 +8,7 @@
 * Journal Entry: [Refocusing on this course](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Refocusing-on-this-course-and-plan-for-future-success)
 * Journal Entry: [Homework Assignment](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Homework-Assignment)
 * Preparatory Materials:
+  * Prep: [Plagarism](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Prep:-Plagarism-Materials)
 * Assignment 2: 
   * Journal Entry: [Getting Started](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Getting-Started)
   * Journal Entry: [Doing the Assignment](https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Doing-Assignment-2)
