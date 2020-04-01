@@ -1,0 +1,1 @@
+I'm hoping to record my thoughts and pull important notes from the GSEA paper in the hopes that it'll help me understand how to find and interpret my results.
