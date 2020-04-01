@@ -33,8 +33,18 @@ gene set permutation - this is not an option given when using the GSEA program. 
 
 2. What is the top gene set returned for the Mesenchymal sub type? what is the top gene set returned for the immunoreactive subtype? for each of the genesets answer the below questions:
 
-There's so many files in the report.  I can't seem to find a way to open them using GSEA.  I don't have the faintest idea how to interpret or even find these results.  I can't find anything on line that let's me know which file to look at.
+There's so many files in the report.  I can't seem to find a way to open them using GSEA.  I don't have the faintest idea how to interpret or even find these results.  I can't find anything on line that let's me know which file to look at. After looking at the files I've found these two called gsea_report_for_na_neg_1585713447832 and gsea_report_for_na_pos_1585713447832.  
 
+
+The top result in the negative file is: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
+The pvalue is 0, NES is -2.95, ES is -0.96
+leading edge tags at 70%
+Top gene is PROCR
+
+The top result of the positive file is:  HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+The pvalue is 0, NES is 2.63, ES is 0.86
+leading edge tags at 57%
+Top gene is FBN1
 
 
 
