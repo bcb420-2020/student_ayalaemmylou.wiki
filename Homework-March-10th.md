@@ -33,7 +33,7 @@ gene set permutation - this is not an option given when using the GSEA program. 
 
 2. What is the top gene set returned for the Mesenchymal sub type? what is the top gene set returned for the immunoreactive subtype? for each of the genesets answer the below questions:
 
-There's so many files in the report.  I can't seem to find a way to open them using GSEA.  I don't have the faintest idea how to interpret or even find these results.
+There's so many files in the report.  I can't seem to find a way to open them using GSEA.  I don't have the faintest idea how to interpret or even find these results.  I can't find anything on line that let's me know which file to look at.
 
 
 
