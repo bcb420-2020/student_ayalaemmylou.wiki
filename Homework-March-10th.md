@@ -27,9 +27,15 @@ I used the information found [here](https://www.gsea-msigdb.org/gsea/doc/GSEAUse
 The questions:
 
 1. Explain the reasons for using each of the above parameters.
-maximum geneset size of 200
-minimum geneset size of 15
-gene set permutation
+maximum geneset size of 200 - this is selected so as not to have any sets above 200
+minimum geneset size of 15 - this is selected so as not to have any sets below 15
+gene set permutation - this is not an option given when using the GSEA program.  It must be geneset.
+
+2. What is the top gene set returned for the Mesenchymal sub type? what is the top gene set returned for the immunoreactive subtype? for each of the genesets answer the below questions:
+
+There's so many files in the report.  I can't seem to find a way to open them using GSEA.  I don't have the faintest idea how to interpret or even find these results.
+
+
 
 
 
