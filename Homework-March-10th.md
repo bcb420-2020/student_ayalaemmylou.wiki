@@ -16,6 +16,14 @@ March 9th
 
 The results are [here](https://github.com/bcb420-2020/student_ayalaemmylou/blob/master/212021/ANGIOGENESIS%25GOBP%25GO_0001525.html) and looked at the [user guide](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideTEXT.htm#_Interpreting_GSEA_Results) to try to interpret the results.
 
+Going back to the assignment and lecture notes I realized I could run a different setting on the GSEA program I downloaded.  Following the examples from lecture I was able to run it.  It was still running the next day March 10th when I was in lecture.  It ran for a week before I had to shut it down in order to do another assignment.  In lecture it was mentioned that it should take 10 minutes.
+
+Upon moving home during the COVID-19 pandemic I was able to acquire another computer in order to run things while I worked on my own.  It finished in 667 seconds.  I tried to run the exact same parameters on my own, it ran for a few hours before I shut it down.  I may try uninstalling and reinstalling it after school is over as well as re-downloading the files.  My computer isn't new, but it's not that old. 
+
+The results are too big to upload to my github.
+
+I used the information found [here](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?_GSEAPreranked_Page) to help interpret and understand them 
+
 The questions:
 
 1. Explain the reasons for using each of the above parameters.
