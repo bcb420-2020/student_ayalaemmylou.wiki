@@ -1,4 +1,4 @@
-Note: I had gone through this unit previously when completing another course created by Prof. Steipe
+Note: I had gone through this unit, as well as the other preparatory units previously when completing another course created by Prof. Steipe.  I no longer have access to 
 
 Date: March 27th 2020
 
@@ -22,5 +22,7 @@ Honesty is the best policy.
 
 Here the _name of a method_ described by _person who wrote a paper_ (_date of paper_) was used to accomplish the goal.
 
+The following code was copied from the stack overflow post found here _link to the stack overflow page_ written by _author of code_
 
+_so and so_ made an interesting point when they said "_insightful and interesting thought" (_link to the other journal_).
 
