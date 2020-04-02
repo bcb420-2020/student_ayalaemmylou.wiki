@@ -12,5 +12,7 @@ March 3rd:
 
 I've been trying with no avail to get things running.  Any sort of analysis crashes my computer after freezing it for 15 minutes, causing me to spend 10 minutes rebooting my computer.  I have determined that the data set is too large for my computer to handle and have to switch data last minute.  I chose a significantly smaller dataset this time and things are running MUCH better.  
 
+The new dataset chosen was GSE98922 found [here](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98922)
+
 I watched [this video](https://www.youtube.com/watch?v=xIu9mm6b7N0) on using David as well as the David Help page on understanding the results.
 
