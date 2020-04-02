@@ -9,3 +9,6 @@ So the first step is to do a Non-Thresholded Gene Set Enrichment Analysis.  I ne
 I'll have to check the GSEA documentation for the input format. [This link](http://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Data_formats#RNK:_Ranked_list_file_format_.28.2A.rnk.29) shows the file format I'm looking for a *.rnk file I have all the data I just need to write it into the file.
 
 I'm going to copy code from Assignment 2 over to assignment 3 in order to get all the data.  I then need to put that data into a file with the Gene symbols and rank. 
+
+I'm trying to create a new dataframe to hold just the gene symbol and the rank by doing `ranked_list$rank <- otherdataframethathasrank$rank`. It's telling me "Error: object 'ranked_list' not found" .  The way I found around that was to do `ranked_list <- data.frame(symbol=otherdataframethathasrank$symbol, rank=otherdataframethathasrank$rank)`
+
