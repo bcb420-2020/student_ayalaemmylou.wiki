@@ -12,3 +12,4 @@ I'm going to copy code from Assignment 2 over to assignment 3 in order to get al
 
 I'm trying to create a new dataframe to hold just the gene symbol and the rank by doing `ranked_list$rank <- otherdataframethathasrank$rank`. It's telling me "Error: object 'ranked_list' not found" .  The way I found around that was to do `ranked_list <- data.frame(symbol=otherdataframethathasrank$symbol, rank=otherdataframethathasrank$rank)`
 
+Using [tidyverse](https://www.tidyverse.org/) the data was written to data/ranked_gene_list.rnk 
