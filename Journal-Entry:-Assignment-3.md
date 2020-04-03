@@ -13,3 +13,18 @@ I'm going to copy code from Assignment 2 over to assignment 3 in order to get al
 I'm trying to create a new dataframe to hold just the gene symbol and the rank by doing `ranked_list$rank <- otherdataframethathasrank$rank`. It's telling me "Error: object 'ranked_list' not found" .  The way I found around that was to do `ranked_list <- data.frame(symbol=otherdataframethathasrank$symbol, rank=otherdataframethathasrank$rank)`
 
 Using [tidyverse](https://www.tidyverse.org/) the data was written to data/ranked_gene_list.rnk 
+
+Now I have a ranked gene list, next step conduce a non-thresholded gene set enrichment analysis.
+
+I downloaded GSEA 4.0.2 and put it in Users/Emily/GSEA-4.0.2
+
+I'm not trying to download java version 11 as I seem not to have it in the path and want to make sure I've got the correct version.  Had to make an oracle account.  I used my personal gmail address.
+
+It was still not added to the PATH (I had hoped it would get added by installation) so it was added manually.  
+`set PATH=%PATH%;C:\Program Files\Java\jdk-11.0.6\bin`
+so that
+`java -version` run in command line returns 
+`java version "11.0.6" 2020-1-14 LTS`
+
+
+
