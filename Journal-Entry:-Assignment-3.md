@@ -56,6 +56,15 @@ I ran
 
 I had switched it to system2 as the comment in the discussion had said without looking up the documentation for system2.  Switching it back to system it runs.  I will leave it to run for a bit.  I may switch it to system2 if I have time.
 
+Looking at it I'm not sure it's running.  The folder which appears normally when I run the command straight in the command line had not appeared.  But the output file has.  That output file appears when I run and it gave the error.  However, the command is still running in R.  I'm not sure if I should leave it or if I should wait and see if it finishes.  I'm not getting any feedback regarding it. My computer made the "I need your permission to do something" sound but I can't find anywhere were it requires my permission to continue.  Looking at the Task Manager nothing seems to be doing enough work so it seems to not be running. 
+
+So, I know the command is correct.  But system(command) is not successfully running the command.  Why not? Let's try system2.
+
+Once I get system2 done correctly.  I get the same "I want permissions noise".  Next best guess is run RStudio with admin privileges. 
+With admin privileges, I don't get the noise.
+`system2(gsea_jar, args = c("GSEAPreRanked", "-gmx", dest_gmt_file, "-rnk", file.path(working_dir, rnk_file), "-collapse", "false", "-nperm", "1000", "-scoring_scheme", "weighted", "-rpt_label", analysis_name, "-plot_top_x", "20", "-rnd_seet", "54321", "-set_max", "200", "-set_min", "15", "-zip_report", "false", "-out", working_dir), stdout = "C:/Users/Emily/Desktop/Desktop/Y5S2/BCB420/Assignment3BCB420/data/gsea_output.txt", stderr = "")`
+does not work.  I don't know why not, it doesn't give me an error or warning. However `system(command)` does work.
+
 
 
 
