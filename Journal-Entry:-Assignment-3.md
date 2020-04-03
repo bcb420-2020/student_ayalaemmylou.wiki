@@ -41,7 +41,20 @@ removing the start gets me the information I need.  It doesn't like my rank file
 I'm getting 
 `expected 2 fields but got: 1 line>symbol rank<`
 
+I'm going to checkout the format of the example rank file from the homework and compare.  it seems mine is not tab deliminated as the one provided is. 
 
+Changing the write to file line to:
+`write.table(x=ranked_list, file=file.path("data", "ranked_gene_list.rnk"), sep = "\t", row.names = FALSE, col.names = TRUE, quote = FALSE)`
+fixed the problem.  I'm removing the lines for tidyverse.
+
+I was able to get it running through command line
+it seems to be going fine.  I'm going to kill it and get it running through R after deleting the files produced.
+Still doesn't run through R.  It's also worth noting that adding java to the path was not permenant.  I know how to do that in linux. Not in windows off the top of my head.  If java isn't being found that might be why it's not running.  
+
+I ran 
+`SETX /M PATH "%PATH%;C:\Program Files\Java\jdk-11.0.6\bin"` in a cmd with admin privileges.
+
+I had switched it to system2 as the comment in the discussion had said without looking up the documentation for system2.  Switching it back to system it runs.  I will leave it to run for a bit.  I may switch it to system2 if I have time.
 
 
 
