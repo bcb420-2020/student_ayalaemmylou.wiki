@@ -26,5 +26,23 @@ so that
 `java -version` run in command line returns 
 `java version "11.0.6" 2020-1-14 LTS`
 
+Following the Protcol I don't quite understand some of the things.  I've gathered that params$whatever is a way to say fill in with whatever should be here.  I would appreciate exampled as I don't quite understand.  What is supposed to be in run_gsea? I don't have the faintest idea.  what are the protocol files? this is the protocol did it have files?  It appears this is assuming that I've got some things that I don't have.  I also don't have a clue what the expression_file or classes_file are supposed to be. 
+
+The plan for now is to move on and see what happens.
+
+Downloading the latest pathway definition file went well. 
+
+Trying to run it copying the command from the protocol did not work. The code I have is as follows:
+`command <- paste("", gsea_jar, "GSEAPreRanked -gmx", dest_gmt_file, "-rnk", file.path(working_dir, rnk_file), "-collapse false -nperm 1000 -scoring_scheme weighted -rpt_label ", analysis_name, "-plot_top_x 20 -rnd_seed 54321 -set_max 200 -set_min 15 -zip_report false -out" ,working_dir, "> C:/Users/Emily/Desktop/Desktop/Y5S2/BCB420/Assignment3BCB420/data/gsea_output.txt", sep = " ")
+system2(command)`
+This ran suspiciously quickly (instantaneously) and produced no output.  So I copied the command to run in cmd manually.  Make sure the command works then I can make sure running the command through R works.  checking the output file gave me this command to run:
+`start java -showversion --module-path=C:\Users\Emily\GSEA_4~1.2\\modules -Xmx4g -Djava.awt.headless=true @C:\Users\Emily\GSEA_4~1.2\\gsea.args --patch-module=jide.common=C:\Users\Emily\GSEA_4~1.2\\lib\jide-components-3.7.4.jar;C:\Users\Emily\GSEA_4~1.2\\lib\jide-dock-3.7.4.jar;C:\Users\Emily\GSEA_4~1.2\\lib\jide-grids-3.7.4.jar --module=org.gsea_msigdb.gsea/xapps.gsea.CLI  GSEAPreRanked -gmx C:/Users/Emily/Desktop/Desktop/Y5S2/BCB420/Assignment3BCB420/data/Supplementary_Table3_Human_GOBP_AllPathways_no_GO_iea_April_01_2020_symbol.gmt -rnk C:/Users/Emily/Desktop/Desktop/Y5S2/BCB420/Assignment3BCB420/data/ranked_gene_list.rnk -collapse false -nperm 1000 -scoring_scheme weighted -rpt_label  Assignment 3 -plot_top_x 20 -rnd_seed 54321 -set_max 200 -set_min 15 -zip_report false -out C:/Users/Emily/Desktop/Desktop/Y5S2/BCB420/Assignment3BCB420/data`
+removing the start gets me the information I need.  It doesn't like my rank file.  
+I'm getting 
+`expected 2 fields but got: 1 line>symbol rank<`
+
+
+
+
 
 
