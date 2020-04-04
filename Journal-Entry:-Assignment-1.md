@@ -5,3 +5,5 @@ I settled on GSE81475 as it seems interesting and has supplementary count files 
 
 I really struggled with this assignment.  I selected a data-set for GSE81475 as it had reads and counts.  I'm unsure on if the dataset was too large for my computer or if I was doing something wrong but any analysis I ran kept crashing my computer.  I'm going to attempt more tomorrow.  At this point I am far beyond the dew date. I hope just to get this assignment done so that I can succeed at the next assignments. 
 
+Follow up: I've concluded that the dataset was too big for my computer.  Aside from the crashing and me generally being not very comfortable with R.
+
