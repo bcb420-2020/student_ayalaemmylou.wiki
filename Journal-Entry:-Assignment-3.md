@@ -71,6 +71,6 @@ I was able to produce enrichment plots by hand.  The lectures posted online (I w
 
 My greatest weakness here is my inability to interpret results.
 
-
+[notebook](https://github.com/bcb420-2020/student_ayalaemmylou/blob/master/A3_EmilyAyala.html)
 
 
