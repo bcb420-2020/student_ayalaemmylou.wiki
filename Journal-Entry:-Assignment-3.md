@@ -69,7 +69,7 @@ I tried to get cytoscape running through R code. I could get a connection withou
 
 I was able to produce enrichment plots by hand.  The lectures posted online (I won't include a link as I suspect I soon won't have access to them anymore) specifically lecture11_discussion was helpful.  
 
-My greatest weakness here is my inability to interpret results.
+Conclusion: My greatest weakness here is my inability to interpret results.
 
 [notebook](https://github.com/bcb420-2020/student_ayalaemmylou/blob/master/A3_EmilyAyala.html)
 
