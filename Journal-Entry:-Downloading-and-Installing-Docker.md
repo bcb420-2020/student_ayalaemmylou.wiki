@@ -9,3 +9,5 @@ To create the image I copied the dockerfile provided into a directory for BCB420
 docker build PATH_TO_FILE
 
 docker could not find the file.  I used an admin terminal to move the file to the docker toolbox folder and renamed it Dockerfile.
+
+This still did not work.  I was not able to get docker working for the previous course and I'm not able to get it working now.  
