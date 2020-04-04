@@ -14,5 +14,7 @@ I've been trying with no avail to get things running.  Any sort of analysis cras
 
 The new dataset chosen was GSE98922 found [here](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98922)
 
+My computer didn't have the memory to run on the larger dataset.  The only issue I was having with assignment 2 was the crashing. A time consuming issue, that also contributed to me not being able to generate plots in assignment 1.
+
 I watched [this video](https://www.youtube.com/watch?v=xIu9mm6b7N0) on using David as well as the David Help page on understanding the results.
 
