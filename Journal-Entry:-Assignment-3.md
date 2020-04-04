@@ -65,6 +65,12 @@ With admin privileges, I don't get the noise.
 `system2(gsea_jar, args = c("GSEAPreRanked", "-gmx", dest_gmt_file, "-rnk", file.path(working_dir, rnk_file), "-collapse", "false", "-nperm", "1000", "-scoring_scheme", "weighted", "-rpt_label", analysis_name, "-plot_top_x", "20", "-rnd_seet", "54321", "-set_max", "200", "-set_min", "15", "-zip_report", "false", "-out", working_dir), stdout = "C:/Users/Emily/Desktop/Desktop/Y5S2/BCB420/Assignment3BCB420/data/gsea_output.txt", stderr = "")`
 does not work.  I don't know why not, it doesn't give me an error or warning. However `system(command)` does work.
 
+I tried to get cytoscape running through R code. I could get a connection without an issue, but the command wouldn't run.  It wouldn't give me an error.  It just wouldn't do anything.  I decided to just do it by hand in cytoscape.
+
+I was able to produce enrichment plots by hand.  The lectures posted online (I won't include a link as I suspect I soon won't have access to them anymore) specifically lecture11_discussion was helpful.  
+
+My greatest weakness here is my inability to interpret results.
+
 
 
 
