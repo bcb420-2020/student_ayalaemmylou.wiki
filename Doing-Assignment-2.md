@@ -18,3 +18,6 @@ My computer didn't have the memory to run on the larger dataset.  The only issue
 
 I watched [this video](https://www.youtube.com/watch?v=xIu9mm6b7N0) on using David as well as the David Help page on understanding the results.
 
+Conclusion:
+This assignment posed a challenge for me but oddly enough went better than the first.  The key there was switching the data-set to something more manageable for my machine.
+
